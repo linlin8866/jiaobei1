@@ -2064,8 +2064,6 @@ EOF
                 "padding":false,
                 "brutal":{
                     "enabled":false,
-                    "up_mbps":1000,
-                    "down_mbps":1000
                 }
             }
         }
@@ -2184,8 +2182,6 @@ EOF
                 "padding":true,
                 "brutal":{
                     "enabled":${IS_BRUTAL},
-                    "up_mbps":1000,
-                    "down_mbps":1000
                 }
             }
         }
@@ -2214,8 +2210,6 @@ EOF
                 "padding":true,
                 "brutal":{
                     "enabled":${IS_BRUTAL},
-                    "up_mbps":1000,
-                    "down_mbps":1000
                 }
             }
         }
@@ -2252,8 +2246,6 @@ EOF
                 "padding":true,
                 "brutal":{
                     "enabled":${IS_BRUTAL},
-                    "up_mbps":1000,
-                    "down_mbps":1000
                 }
             }
         }
@@ -2297,8 +2289,6 @@ EOF
                 "padding":true,
                 "brutal":{
                     "enabled":${IS_BRUTAL},
-                    "up_mbps":1000,
-                    "down_mbps":1000
                 }
             }
         }
@@ -2349,8 +2339,6 @@ EOF
                 "padding":true,
                 "brutal":{
                     "enabled":${IS_BRUTAL},
-                    "up_mbps":1000,
-                    "down_mbps":1000
                 }
             }
         }
@@ -2401,8 +2389,6 @@ EOF
                 "padding":true,
                 "brutal":{
                     "enabled":${IS_BRUTAL},
-                    "up_mbps":1000,
-                    "down_mbps":1000
                 }
             }
         }
@@ -2454,8 +2440,6 @@ EOF
                 "padding":true,
                 "brutal":{
                     "enabled":${IS_BRUTAL},
-                    "up_mbps":1000,
-                    "down_mbps":1000
                 }
             }
         }
